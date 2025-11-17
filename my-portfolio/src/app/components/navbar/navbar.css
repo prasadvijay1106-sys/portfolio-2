@@ -1,0 +1,56 @@
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  background-color: rgb(224, 224, 224);
+  color: #1f1f1f;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  
+}
+
+li:hover{
+    color:rgb(25, 167, 177);
+    cursor: pointer;
+}
+
+.logo {
+  font-size: 1.5rem;
+  
+}
+.navtabs li a {
+  color: black;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.navtabs li a:hover {
+  color:rgb(28, 177, 164);
+}
+
+.navtabs{
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+.navtabs a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+.linkedin{
+    font-size: 1.5rem;
+  font-weight: bolder;
+}
+
+.navtabs a:hover {
+  color: #00d9ff;
+}
+
+
